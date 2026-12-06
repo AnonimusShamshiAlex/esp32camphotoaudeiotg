@@ -1,4 +1,5 @@
-# ESP32-S3-CAM + MAX9814 → Telegram
+# TeleBug S3
+Autonomous ESP32-S3-CAM + MAX9814 Telegram Security & AudioESP32-S3-CAM + MAX9814 → Telegram
 
 ![описание](https://cdn.hackaday.io/images/2892101796553452149.jpg)
 
